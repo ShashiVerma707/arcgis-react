@@ -1,0 +1,52 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lodhi Garden",
+        "kind": "Urban park",
+        "city": "New Delhi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.2219, 28.5931]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cubbon Park walking loop",
+        "kind": "Walking route",
+        "city": "Bengaluru"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [77.5913, 12.9788],
+          [77.5941, 12.9772],
+          [77.5966, 12.9761],
+          [77.5986, 12.9793]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mumbai waterfront study area",
+        "kind": "Study area",
+        "city": "Mumbai"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [72.8177, 18.9188],
+          [72.8297, 18.9188],
+          [72.8297, 18.9272],
+          [72.8177, 18.9272],
+          [72.8177, 18.9188]
+        ]]
+      }
+    }
+  ]
+}
