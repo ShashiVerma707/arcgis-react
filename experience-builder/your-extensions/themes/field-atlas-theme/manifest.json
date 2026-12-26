@@ -1,0 +1,19 @@
+{
+  "name": "field-atlas-theme",
+  "label": "Field Atlas",
+  "type": "theme",
+  "font": {
+    "fontFamily": "\"Avenir Next\", Arial, sans-serif",
+    "color": "#17322f"
+  },
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Field Atlas",
+  "description": "A calm, map-focused theme with teal accents and responsive components.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "translatedLocales": [
+    "en"
+  ],
+  "isNewTheme": true
+}

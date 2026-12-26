@@ -1,0 +1,51 @@
+{
+  "src": {
+    "primary": {
+      "color": "#147d79"
+    },
+    "secondary": {
+      "color": "#b8cec9"
+    }
+  },
+  "ref": {
+    "typeface": {
+      "fontFamily": "\"Avenir Next\", Arial, sans-serif"
+    },
+    "palette": {
+      "primary": {
+        "500": "#147d79",
+        "600": "#0f6965",
+        "700": "#0a5753"
+      },
+      "secondary": {
+        "400": "#b8cec9",
+        "500": "#9bb9b3"
+      }
+    }
+  },
+  "sys": {
+    "color": {
+      "light": {
+        "primary": {
+          "main": "#147d79"
+        },
+        "secondary": {
+          "main": "#b8cec9",
+          "text": "#17322f"
+        },
+        "surface": {
+          "background": "#f3f7f6",
+          "paper": "#ffffff",
+          "header": "#173e3b",
+          "headerText": "#ffffff"
+        },
+        "action": {
+          "link": {
+            "default": "#147d79",
+            "hover": "#0f6965"
+          }
+        }
+      }
+    }
+  }
+}

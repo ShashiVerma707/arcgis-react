@@ -1,0 +1,16 @@
+{
+  "name": "field-atlas-panel",
+  "label": "Field Atlas Explorer",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Field Atlas",
+  "description": "Search and browse features from a configured feature layer.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {},
+  "defaultSize": {
+    "width": 360,
+    "height": 520
+  }
+}

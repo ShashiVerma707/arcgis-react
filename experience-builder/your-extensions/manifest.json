@@ -1,0 +1,7 @@
+{
+  "name": "field-atlas-extensions",
+  "type": "exb-web-extension-repo",
+  "description": "Field Atlas custom widgets and themes for Experience Builder Developer Edition.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0"
+}

@@ -2,3 +2,10 @@ node_modules
 dist
 .env
 *.local
+coverage/
+*.log
+
+# Local Experience Builder SDK downloads and sample checkouts
+experience-builder/developer-edition/
+experience-builder/sdk-sample/
+experience-builder/arcgis-experience-builder-*.zip
